@@ -4,7 +4,7 @@
 ---
 
 ### About Me
-* Currently in my 5th semester of **Systems Analysis and Development** at Unisinos.
+* Currently in my 6th semester of **Systems Analysis and Development** at Unisinos.
 * Background as an **Electronics Technician**, which sharpened my logic and troubleshooting skills.
 * Transitioning into a Software Development role with a focus on **Spring Boot**.
 
