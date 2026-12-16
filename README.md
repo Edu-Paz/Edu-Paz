@@ -15,7 +15,7 @@
 * **Databases:** PostgreSQL, H2, MySQL.
 
 ### Featured Projects
-* **Resale Tracker:** A full-stack financial management system for resellers, featuring a layered Spring Boot REST API with JWT authentication and a React SPA front-end with custom routing and in-memory state management.
+* **Resalesfy:** A full-stack financial management system for resellers, featuring a layered Spring Boot REST API with JWT authentication and a React SPA front-end with custom routing and in-memory state management.
 * **DSCommerce:** A robust e-commerce back-end featuring a complex domain model, JWT security, CRUD operations and advanced queries.
 * **Event System:** Implementation of complex Domain Modeling and ORM, managing Many-to-Many relationships and database seeding.
 * **Order Service:** A Spring Boot application focused on Dependency Injection and Component Coupling to calculate order totals with custom shipping logic.
